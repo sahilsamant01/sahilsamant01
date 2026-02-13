@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there! 👋 I'm Sahil Samant
 
-<!--
-**sahilsamant01/sahilsamant01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+Masters student in IT at UNSW, specializing in AI | Aspiring AI Engineer
 
-Here are some ideas to get you started:
+## 🔭 Current Focus
+- Building ML/AI projects
+- Learning deep learning and model deployment
+- Strengthening DSA and system design skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+**Languages:** Python, SQL  
+**ML/AI:** TensorFlow, PyTorch, scikit-learn, Pandas, NumPy  
+**Tools:** Git, Jupyter, Docker  
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/sahil-samant-9141181b2/
+- Email: sahilsamant01@gmail.com
